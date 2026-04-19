@@ -1,0 +1,149 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+.terraform.lock.hcl
+*.tfplan
+crash.log
+
+# Variables - exclude actual values but keep examples
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+!dev.tfvars.example
+!tst.tfvars.example
+!acc.tfvars.example
+!prd.tfvars.example
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+.DS_Store
+Thumbs.db
+*.sublime-project
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.envrc
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.AppleDouble
+.LSOverride
+.directory
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+~*
+*.swp
+*.swo
+
+# Azure specific
+*.azurermtemplate.json
+credentials.json
+kubeconfig
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Backup files
+*.bak.*
+*.sql
+
+# Python (for scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node (for tooling)
+node_modules/
+npm-debug.log
+package-lock.json
+yarn.lock
+
+# Go (for tooling)
+*.test
+*.out
+
+# Bash history
+.bash_history
+.zsh_history
+
+# Azure CLI cache
+.azure/
+
+# Packer
+packer-manifest.json
+packer.log
+
+# Ansible
+*.retry
+
+# SSH keys
+*.pem
+*.key
+!*.key.example
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# CI/CD secrets
+.github/workflows/*.key
+.github/workflows/*.secret
+
+# Local testing
+local/
+test/local/
+
+# IDE specific project files
+.vscode/launch.json
+.vscode/settings.json
+.idea/workspace.xml
+.idea/misc.xml
